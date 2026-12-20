@@ -15,23 +15,20 @@
       --brown-soft: #7a5548;
       --ribbon: #ebd4cf;
       --primary: #b87b74;
-      --primary-dark: #8c544d;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
     body {
       background: radial-gradient(circle at top, #fcf3f1 0%, var(--bg) 55%, var(--bg-accent) 100%);
       color: var(--brown);
-      padding-bottom: 110px;
+      padding-bottom: 115px;
       min-height: 100vh;
     }
 
-    /* الهيدر */
     header {
       text-align: center;
       padding: 20px 16px 22px;
       border-bottom: 2px dashed var(--border);
-      position: relative;
     }
     .top-bar {
       display: flex;
@@ -57,12 +54,8 @@
       padding: 5px 12px;
       border-radius: 99px;
       cursor: pointer;
-      transition: 0.2s;
     }
-    .lang-btn.active {
-      background: var(--brown);
-      color: #fffaf7;
-    }
+    .lang-btn.active { background: var(--brown); color: #fffaf7; }
 
     .logo {
       font-family: 'Great Vibes', cursive;
@@ -70,41 +63,23 @@
       color: var(--brown);
       line-height: 1.1;
       font-weight: 400;
-      text-shadow: 0 2px 6px rgba(74, 44, 34, 0.08);
     }
-    .tagline {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--brown);
-      margin-top: 4px;
-    }
-    .tagline span {
-      color: var(--brown-soft);
-      font-weight: 600;
-      font-size: 0.85rem;
-    }
+    .tagline { font-size: 0.95rem; font-weight: 700; margin-top: 4px; }
+    .tagline span { color: var(--brown-soft); font-weight: 600; font-size: 0.85rem; }
     .section-ribbon {
       display: inline-block;
       margin-top: 14px;
       background: var(--ribbon);
       border: 1px solid var(--border);
-      color: var(--brown);
       padding: 6px 28px;
       border-radius: 99px;
       font-size: 1.1rem;
       font-weight: 800;
-      box-shadow: 0 3px 10px rgba(74,44,34,0.06);
     }
-    .price-note {
-      display: block;
-      margin-top: 8px;
-      font-size: 0.78rem;
-      color: var(--brown-soft);
-    }
+    .price-note { display: block; margin-top: 8px; font-size: 0.78rem; color: var(--brown-soft); }
 
     .container { max-width: 820px; margin: 0 auto; padding: 16px; }
 
-    /* أزرار التبديل بين العيد ورمضان */
     .tabs {
       display: flex;
       gap: 10px;
@@ -113,7 +88,6 @@
       padding: 6px;
       border-radius: 16px;
       border: 1.5px solid var(--border);
-      box-shadow: 0 4px 12px rgba(74,44,34,0.05);
     }
     .tab-btn {
       flex: 1;
@@ -125,23 +99,11 @@
       font-weight: 800;
       color: var(--brown-soft);
       cursor: pointer;
-      transition: 0.2s;
     }
-    .tab-btn.active {
-      background: var(--brown);
-      color: #fffaf7;
-      box-shadow: 0 4px 10px rgba(74,44,34,0.2);
-    }
+    .tab-btn.active { background: var(--brown); color: #fffaf7; }
 
-    /* كروت الأقسام زي المنيو */
-    .categories-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-    @media (min-width: 680px) {
-      .categories-grid { grid-template-columns: 1fr 1fr; }
-    }
+    .categories-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    @media (min-width: 680px) { .categories-grid { grid-template-columns: 1fr 1fr; } }
 
     .category-box {
       background: var(--card);
@@ -149,7 +111,6 @@
       border-radius: 18px;
       padding: 16px;
       box-shadow: 0 4px 14px rgba(74,44,34,0.05);
-      position: relative;
     }
     .category-header {
       text-align: center;
@@ -157,16 +118,8 @@
       margin-bottom: 12px;
       border-bottom: 1px dashed var(--border);
     }
-    .category-header h2 {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--brown);
-    }
-    .category-header span {
-      font-size: 0.85rem;
-      color: var(--brown-soft);
-      font-weight: 600;
-    }
+    .category-header h2 { font-size: 1.15rem; font-weight: 800; }
+    .category-header span { font-size: 0.85rem; color: var(--brown-soft); font-weight: 600; }
 
     .item-row {
       display: flex;
@@ -177,18 +130,8 @@
       border-bottom: 1px solid #f2e4e0;
     }
     .item-row:last-child { border-bottom: none; }
-
-    .item-info h3 {
-      font-size: 0.94rem;
-      font-weight: 700;
-      color: var(--brown);
-      line-height: 1.3;
-    }
-    .item-info span {
-      font-size: 0.78rem;
-      color: var(--brown-soft);
-      display: block;
-    }
+    .item-info h3 { font-size: 0.94rem; font-weight: 700; line-height: 1.3; }
+    .item-info span { font-size: 0.78rem; color: var(--brown-soft); display: block; }
 
     .qty-control {
       display: flex;
@@ -210,14 +153,9 @@
       font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
-    .qty-btn:active { transform: scale(0.92); }
-    .qty-val { min-width: 18px; text-align: center; font-weight: 800; font-size: 0.9rem; color: var(--brown); }
+    .qty-val { min-width: 18px; text-align: center; font-weight: 800; font-size: 0.9rem; }
 
-    /* الفوتر */
     footer {
       text-align: center;
       margin-top: 26px;
@@ -228,7 +166,6 @@
     }
     footer strong { color: var(--brown); display: block; font-size: 0.95rem; margin-bottom: 2px; }
 
-    /* شريط السلة السفلي */
     .cart-bar {
       position: fixed;
       bottom: 16px;
@@ -249,7 +186,6 @@
     }
     .cart-bar.show { display: flex; }
 
-    /* نافذة إتمام الطلب */
     .modal-bg {
       position: fixed;
       inset: 0;
@@ -274,13 +210,7 @@
     }
     @media (min-width: 600px) { .modal { border-radius: 22px; } }
 
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-      color: var(--brown);
-    }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
     .close-btn {
       background: var(--ribbon);
       border: none;
@@ -291,7 +221,6 @@
       cursor: pointer;
       color: var(--brown);
     }
-
     .summary-box {
       background: var(--bg);
       border: 1px dashed var(--primary);
@@ -300,11 +229,9 @@
       margin-bottom: 14px;
       font-size: 0.9rem;
       line-height: 1.7;
-      color: var(--brown);
     }
-
     .form-group { margin-bottom: 12px; }
-    .form-group label { display: block; font-size: 0.88rem; font-weight: 700; margin-bottom: 4px; color: var(--brown); }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 700; margin-bottom: 4px; }
     .form-group input, .form-group textarea {
       width: 100%;
       padding: 10px 12px;
@@ -313,10 +240,7 @@
       font-size: 0.95rem;
       background: #fff;
       color: var(--brown);
-      outline: none;
     }
-    .form-group input:focus, .form-group textarea:focus { border-color: var(--brown); }
-
     .submit-btn {
       width: 100%;
       padding: 14px;
@@ -330,7 +254,6 @@
       margin-top: 6px;
     }
     .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
-
     .status-msg { text-align: center; margin-top: 12px; font-weight: 700; font-size: 0.95rem; }
     .success { color: #207a45; }
     .error { color: #b53028; }
@@ -374,7 +297,6 @@
     <strong id="cart-cta">تأكيد الطلب ←</strong>
   </div>
 
-  <!-- نافذة إتمام الطلب -->
   <div class="modal-bg" id="modal-bg">
     <div class="modal">
       <div class="modal-header">
@@ -409,73 +331,52 @@
   </div>
 
   <script>
-    // ====================================================
-    // 🔴 حط التوكن بتاع البوت هنا بس (الـ ID محطوط جاهز) 🔴
-    // ====================================================
-    const TELEGRAM_BOT_TOKEN = "PUT_YOUR_BOT_TOKEN_HERE";
+    const TELEGRAM_BOT_TOKEN = "9089458537:AAFkY0kg_MRSOZZfN9uQkb-p2331SxhK9tI";
     const TELEGRAM_CHAT_ID   = "5891096675";
 
     const i18n = {
       ar: {
-        dir: "rtl",
-        lang: "ar",
+        dir: "rtl", lang: "ar",
         title: "Sugar Mood | نواعم العيد وحلويات رمضان",
         tagline: 'صُنع بحب في البيت • <span>Melt-In-Your-Mouth Treats</span>',
         ribbonEid: "نواعم العيد • Eid Delights",
         ribbonRamadan: "حلويات رمضان • Ramadan Specials",
         priceNote: "الأسعار تُحدد عند تأكيد الطلب",
-        tabEid: "نواعم العيد",
-        tabRamadan: "حلويات رمضان",
+        tabEid: "نواعم العيد", tabRamadan: "حلويات رمضان",
         footerTitle: "للطلب والحجز المسبق • For Orders & Pre-Orders",
         footerSub: "حلويات بيتي طازجة بكل حب • Fresh Homemade with Love",
         cartCount: (n) => `${n} أصناف / كميات`,
-        cartSub: "اضغط لإتمام الطلب",
-        cartCta: "تأكيد الطلب ←",
-        modalTitle: "إتمام الطلب",
-        summaryTitle: "الطلبات المختارة:",
+        cartSub: "اضغط لإتمام الطلب", cartCta: "تأكيد الطلب ←",
+        modalTitle: "إتمام الطلب", summaryTitle: "الطلبات المختارة:",
         qtyLabel: (q) => `الكمية: ${q}`,
-        lblName: "الاسم بالكامل *",
-        phName: "مثال: أحمد محمد",
-        lblPhone: "رقم الموبايل (واتساب) *",
-        phPhone: "01xxxxxxxxx",
-        lblAddress: "العنوان / طريقة الاستلام *",
-        phAddress: "المنطقة والشارع أو استلام من البيت",
-        lblNotes: "ملاحظات إضافية (اختياري)",
-        phNotes: "أي ملاحظات على الحشو أو التسوية...",
-        submit: "إرسال الطلب الآن",
-        sending: "جاري إرسال الطلب...",
+        lblName: "الاسم بالكامل *", phName: "مثال: أحمد محمد",
+        lblPhone: "رقم الموبايل (واتساب) *", phPhone: "01xxxxxxxxx",
+        lblAddress: "العنوان / طريقة الاستلام *", phAddress: "المنطقة والشارع أو استلام من البيت",
+        lblNotes: "ملاحظات إضافية (اختياري)", phNotes: "أي ملاحظات على الحشو أو التسوية...",
+        submit: "إرسال الطلب الآن", sending: "جاري إرسال الطلب...",
         success: "✅ تم استلام طلبك بنجاح! هنتواصل معاك لتأكيد السعر والموعد.",
         error: "❌ حصل خطأ في الإرسال. اتأكد من إنك حطيت توكن البوت صح.",
         noNotes: "لا يوجد"
       },
       en: {
-        dir: "ltr",
-        lang: "en",
+        dir: "ltr", lang: "en",
         title: "Sugar Mood | Eid Delights & Ramadan Specials",
         tagline: 'Melt-In-Your-Mouth Treats • <span>Handmade at Home</span>',
         ribbonEid: "Eid Delights • نواعم العيد",
         ribbonRamadan: "Ramadan Specials • حلويات رمضان",
         priceNote: "Prices are confirmed upon order review",
-        tabEid: "Eid Delights",
-        tabRamadan: "Ramadan Specials",
+        tabEid: "Eid Delights", tabRamadan: "Ramadan Specials",
         footerTitle: "For Orders & Pre-Orders • للطلب والحجز المسبق",
         footerSub: "Fresh Homemade with Love • حلويات بيتي طازجة بكل حب",
         cartCount: (n) => `${n} items`,
-        cartSub: "Tap to complete order",
-        cartCta: "Confirm Order →",
-        modalTitle: "Complete Order",
-        summaryTitle: "Selected Items:",
+        cartSub: "Tap to complete order", cartCta: "Confirm Order →",
+        modalTitle: "Complete Order", summaryTitle: "Selected Items:",
         qtyLabel: (q) => `Qty: ${q}`,
-        lblName: "Full Name *",
-        phName: "e.g. Ahmed Mohamed",
-        lblPhone: "Phone / WhatsApp *",
-        phPhone: "01xxxxxxxxx",
-        lblAddress: "Address / Pickup Method *",
-        phAddress: "Area, street, or home pickup",
-        lblNotes: "Additional Notes (Optional)",
-        phNotes: "Any filling or baking notes...",
-        submit: "Send Order Now",
-        sending: "Sending order...",
+        lblName: "Full Name *", phName: "e.g. Ahmed Mohamed",
+        lblPhone: "Phone / WhatsApp *", phPhone: "01xxxxxxxxx",
+        lblAddress: "Address / Pickup Method *", phAddress: "Area, street, or home pickup",
+        lblNotes: "Additional Notes (Optional)", phNotes: "Any filling or baking notes...",
+        submit: "Send Order Now", sending: "Sending order...",
         success: "✅ Your order has been received! We will contact you to confirm details.",
         error: "❌ Failed to send. Please check that the Bot Token is set properly.",
         noNotes: "None"
@@ -485,8 +386,7 @@
     const menuData = {
       eid: [
         {
-          arTitle: "الكحك",
-          enTitle: "Kahk",
+          arTitle: "الكحك", enTitle: "Kahk",
           items: [
             { id: "e1", ar: "كحك سادة", en: "Plain Kahk" },
             { id: "e2", ar: "كحك ملبن", en: "Kahk with Malban" },
@@ -497,8 +397,7 @@
           ]
         },
         {
-          arTitle: "البسكويت",
-          enTitle: "Biscuits",
+          arTitle: "البسكويت", enTitle: "Biscuits",
           items: [
             { id: "e7", ar: "بسكويت زبدة", en: "Classic Butter Biscuits" },
             { id: "e8", ar: "بسكويت برتقال", en: "Orange Biscuits" },
@@ -507,8 +406,7 @@
           ]
         },
         {
-          arTitle: "البيتي فور والغريبة والسابليه",
-          enTitle: "Petit Four, Ghorayeba & Sablé",
+          arTitle: "البيتي فور والغريبة والسابليه", enTitle: "Petit Four, Ghorayeba & Sablé",
           items: [
             { id: "e11", ar: "بيتي فور شوكولاتة", en: "Chocolate Petit Four" },
             { id: "e12", ar: "بيتي فور فانيليا", en: "Vanilla Petit Four" },
@@ -520,8 +418,7 @@
           ]
         },
         {
-          arTitle: "علب مشكلة",
-          enTitle: "Assorted Boxes",
+          arTitle: "علب مشكلة", enTitle: "Assorted Boxes",
           items: [
             { id: "e18", ar: "علبة مشكل كيلو", en: "Mixed Assorted Box (1 Kg)" },
             { id: "e19", ar: "علبة مشكل نصف كيلو", en: "Mixed Assorted Box (1/2 Kg)" }
@@ -530,8 +427,7 @@
       ],
       ramadan: [
         {
-          arTitle: "الكنافة",
-          enTitle: "Kunafa",
+          arTitle: "الكنافة", enTitle: "Kunafa",
           items: [
             { id: "r1", ar: "كنافة بالمانجو", en: "Mango Kunafa" },
             { id: "r2", ar: "كنافة بالمكسرات", en: "Kunafa with Mixed Nuts" },
@@ -543,8 +439,7 @@
           ]
         },
         {
-          arTitle: "القطايف",
-          enTitle: "Qatayef",
+          arTitle: "القطايف", enTitle: "Qatayef",
           items: [
             { id: "r8", ar: "قطايف مكسرات", en: "Qatayef with Mixed Nuts" },
             { id: "r9", ar: "قطايف كريمة", en: "Qatayef with Cream" },
@@ -552,8 +447,7 @@
           ]
         },
         {
-          arTitle: "الجلاش وأم علي",
-          enTitle: "Gulash & Umm Ali",
+          arTitle: "الجلاش وأم علي", enTitle: "Gulash & Umm Ali",
           items: [
             { id: "r11", ar: "جلاش بالكريمة", en: "Cream-Filled Gulash" },
             { id: "r12", ar: "جلاش بالمكسرات", en: "Gulash with Mixed Nuts" },
@@ -563,8 +457,7 @@
           ]
         },
         {
-          arTitle: "البسبوسة",
-          enTitle: "Basbousa",
+          arTitle: "البسبوسة", enTitle: "Basbousa",
           items: [
             { id: "r16", ar: "بسبوسة سادة", en: "Plain Basbousa" },
             { id: "r17", ar: "بسبوسة بالمانجو", en: "Mango Basbousa" },
@@ -575,8 +468,7 @@
       ]
     };
 
-    let currentLang = 'ar';
-    let currentTab = 'eid';
+    let currentLang = "ar", currentTab = "eid";
     const cart = {};
 
     function setLang(lang) {
@@ -585,21 +477,54 @@
       document.documentElement.lang = t.lang;
       document.documentElement.dir = t.dir;
       document.title = t.title;
+      document.getElementById("btn-ar").classList.toggle("active", lang === "ar");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("tagline").innerHTML = t.tagline;
+      document.getElementById("price-note").textContent = t.priceNote;
+      document.getElementById("tab-eid").textContent = t.tabEid;
+      document.getElementById("tab-ramadan").textContent = t.tabRamadan;
+      document.getElementById("footer-title").textContent = t.footerTitle;
+      document.getElementById("footer-sub").textContent = t.footerSub;
+      document.getElementById("cart-sub").textContent = t.cartSub;
+      document.getElementById("cart-cta").textContent = t.cartCta;
+      document.getElementById("modal-title").textContent = t.modalTitle;
+      document.getElementById("lbl-name").textContent = t.lblName;
+      document.getElementById("cust-name").placeholder = t.phName;
+      document.getElementById("lbl-phone").textContent = t.lblPhone;
+      document.getElementById("cust-phone").placeholder = t.phPhone;
+      document.getElementById("lbl-address").textContent = t.lblAddress;
+      document.getElementById("cust-address").placeholder = t.phAddress;
+      document.getElementById("lbl-notes").textContent = t.lblNotes;
+      document.getElementById("cust-notes").placeholder = t.phNotes;
+      document.getElementById("submit-btn").textContent = t.submit;
+      updateRibbon();
+      renderMenu();
+      updateCartBar();
+      if (document.getElementById("modal-bg").classList.contains("open")) renderSummary();
+    }
 
-      document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    function updateRibbon() {
+      const t = i18n[currentLang];
+      document.getElementById("ribbon-title").textContent = currentTab === "eid" ? t.ribbonEid : t.ribbonRamadan;
+    }
 
-      document.getElementById('tagline').innerHTML = t.tagline;
-      document.getElementById('price-note').textContent = t.priceNote;
-      document.getElementById('tab-eid').textContent = t.tabEid;
-      document.getElementById('tab-ramadan').textContent = t.tabRamadan;
-      document.getElementById('footer-title').textContent = t.footerTitle;
-      document.getElementById('footer-sub').textContent = t.footerSub;
-      document.getElementById('cart-sub').textContent = t.cartSub;
-      document.getElementById('cart-cta').textContent = t.cartCta;
-      document.getElementById('modal-title').textContent = t.modalTitle;
-      document.getElementById('lbl-name').textContent = t.lblName;
-      document.getElementById('cust-name').placeholder = t.phName;
-      document.getElementById('lbl-phone').textContent = t.lblPhone;
-      document.getElementById('cust-phone').placeholder = t.phPhone;
-      document.getElementById('lbl-addr
+    function switchTab(tab, btn) {
+      currentTab = tab;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      updateRibbon();
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const container = document.getElementById("menu-container");
+      container.innerHTML = "";
+      menuData[currentTab].forEach(section => {
+        const box = document.createElement("div");
+        box.className = "category-box";
+        const mainTitle = currentLang === "ar" ? section.arTitle : section.enTitle;
+        const subTitle = currentLang === "ar" ? section.enTitle : section.arTitle;
+        box.innerHTML = `<div class="category-header"><h2>${mainTitle}</h2><span>${subTitle}</span></div>`;
+        section.items.forEach(item => {
+          const qty = cart[item.id] ? cart[item.id].qty : 0;
+          const mainItem = currentLang === "ar" ? item.ar : item.en;
